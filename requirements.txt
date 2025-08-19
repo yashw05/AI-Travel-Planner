@@ -1,0 +1,7 @@
+crewai
+crewai_tools
+ollama
+streamlit
+uvicorn
+fpdf
+dotenv
